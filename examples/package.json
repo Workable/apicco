@@ -21,7 +21,7 @@
   "license": "MIT",
   "dependencies": {
     "@hapi/boom": "^10.0.1",
-    "@hapi/joi": "^15.1.1",
+    "joi": "^18.3.2",
     "koa": "^2.16.4",
     "koa-bodyparser": "^4.2.1"
   }
