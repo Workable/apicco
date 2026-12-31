@@ -39,5 +39,8 @@
   "peerDependencies": {
     "joi": "^18.0.0",
     "koa": "^2.0.0 || ^3.0.0"
+  },
+  "overrides": {
+    "glob@>=10": "^15.0.14"
   }
 }

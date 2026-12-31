@@ -43,5 +43,8 @@
     "prettier-eslint": "^17.1.1",
     "prettier-eslint-cli": "^9.2.1"
   },
-  "dependencies": {}
+  "dependencies": {},
+  "overrides": {
+    "minimatch": "^11.0.8"
+  }
 }
